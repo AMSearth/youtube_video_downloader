@@ -11,9 +11,9 @@ Before embarking on your download quest, ensure your character has the following
 * **⚙️ FFmpeg:** *Crucial hidden item!* Required to forge downloaded audio into the `MP3` format. Make sure FFmpeg is installed and added to your system's PATH.
 
 ## 📜 Installation
-
-Open your command-line terminal and cast the following spell to install or upgrade the required python library:
+This are required to run yt-dlp so install them
 
 ```bash
 pip install -U yt-dlp
 sudo apt install ffmpeg
+
